@@ -1,0 +1,13 @@
+//null hadling in js or undefined handling in js
+
+let obj = {
+    name : "pavan",
+    age : 30
+}
+
+obj = null; 
+// console.log(obj.name); // TypeError: Cannot read properties of null (reading 'name')
+console.log(obj?.name); // undefined
+
+ // console.log("Hello JS World"); // wont execute because of the error in the previous line.
+console.log("Hello JS World"); // will execute because of the optional chaining operator in the previous line.

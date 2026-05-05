@@ -1,0 +1,2 @@
+// 8 different types of falsy values in JavaScript: false, 0, -0, 0n, "", null, undefined, and NaN. Everything else is truthy.
+// trythy values: true, {}, [], function(){}, 42, "0", "false", new Date(), -42, 3.14, -3.14, Infinity, -Infinity
